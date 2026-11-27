@@ -1,4 +1,7 @@
 <h2 align="center">Hi, I'm Bhumika Sharma 👋</h2>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Bhumi2000&label=Profile%20views&color=blue&style=flat" />
+</p>
 
 <p align="center">
 🚀 <strong>BTech CSE | Full Stack Developer | ML Beginner</strong><br>
