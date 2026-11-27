@@ -54,20 +54,7 @@ Python + ML Regression
 
 ---
 
-## 📈 LeetCode & Coding Practice
 
-Actively practicing foundational problem-solving and data structures:
-
-- Arrays  
-- Strings  
-- Two Pointers  
-- Hashmaps  
-- Sliding Window  
-- Trees (Basics)  
-
-🎯 **Goal:** 100 questions by the end of Semester 3
-
----
 
 ## 🌐 Connect With Me
 
