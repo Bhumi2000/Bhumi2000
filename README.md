@@ -76,7 +76,6 @@ Python + ML Regression
 
 ### ⭐ Currently working on:
 - Full Stack E-Commerce project  
-- 90-Day Roadmap  
 - Machine Learning beginner path  
 
 Let's build something amazing! 🚀
