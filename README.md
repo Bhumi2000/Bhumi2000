@@ -1,82 +1,30 @@
-<h2 align="center">Hi, I'm Bhumika Sharma 👋</h2>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Bhumi2000&label=Profile%20views&color=blue&style=flat" />
-</p>
+# Hi, I'm Bhumika Sharma 👋
 
-<p align="center">
-🚀 <strong>BTech CSE | Full Stack Developer | ML Beginner</strong><br>
-third-year Computer Science student passionate about real-world projects, full-stack development, and exploring machine learning.
-</p>
+I'm a B.Tech Computer Science and Engineering student at **Bennett University** (Class of 2028). My recent projects explore two questions. When should we retrain a sales forecast model? When should a support agent step in to review an AI reply?
 
----
+**Open to remote and on-site internships.** I'm currently learning data structures, web development and machine learning.
 
-## 🛠 Tech Stack
+[LinkedIn](https://www.linkedin.com/in/bhumika-sharma-18012007bs) · [Email](mailto:sharmabhumi2007@gmail.com)
 
-### **Languages**
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+## Selected projects
 
-### **Frontend**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+### [Bakery sales forecasting](https://github.com/Bhumi2000/G186_MP089) · Python, FastAPI, Docker
 
-### **Backend**
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+How many loaves will a bakery sell tomorrow? Our three-person team trained a Random Forest model on sales data from Nagpur. I worked on the prediction API, input validation, tests and container setup.
 
-### **Machine Learning**
-![NumPy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+After retraining, our model's mean absolute error fell from **122.2 to 49.2 loaves** on the same evaluation set.
 
----
+[API code](https://github.com/Bhumi2000/G186_MP089/blob/main/src/api.py) · [Tests](https://github.com/Bhumi2000/G186_MP089/blob/main/tests/test_api_schema.py) · [Evaluation results](https://github.com/Bhumi2000/G186_MP089/blob/main/reports/findings.yaml)
 
-## 🔥 Projects
+### [PolicyPilot AI](https://github.com/Bhumi2000/PolicyPilotAI) · FastAPI, React, Gemini
 
-### 🔹 **Mini E-Commerce (Full Stack)**
-React + Spring Boot + MySQL  
-*(Link coming soon)*
+I led a two-person team building a tool that finds relevant policy clauses, drafts a customer support reply and flags cases for human review. The prompt lab lets you compare three approaches on the same complaint.
 
-### 🔹 **Weather App**
-JavaScript + OpenWeather API
+[See the prompt lab](https://github.com/Bhumi2000/PolicyPilotAI/blob/main/docs/screenshots/shot_promptlab_compare.png) · [Retrieval code](https://github.com/Bhumi2000/PolicyPilotAI/blob/main/backend/app/services/retrieval.py) · [Sample cases](https://github.com/Bhumi2000/PolicyPilotAI/blob/main/test-data/inputs.json)
 
-### 🔹 **Notes App**
-React + LocalStorage
+## More experiments
 
-### 🔹 **Product REST API**
-Spring Boot CRUD backend
-
-### 🔹 **House Price Prediction**
-Python + ML Regression
-
----
-
-
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhumika-sharma-30b371329)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bhumi2000)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharmabhumi2007@gmail.com)
-
----
-
-<p align="center">
-💙 Always Learning • Always Building • Always Improving 💙
-</p>
-
-
----
-
-### ⭐ Currently working on:
-- Full Stack E-Commerce project  
-- Machine Learning beginner path  
-
-Let's build something amazing! 🚀
-
+| Project | Question |
+| --- | --- |
+| [Credit Crash](https://github.com/Bhumi2000/Credit-Crash) | How much do fees and interest add to a purchase paid in instalments? |
+| [Reproducible data generation](https://github.com/Bhumi2000/mlopsp1) | Can two Python runs produce exactly the same 600 synthetic delivery records? |
