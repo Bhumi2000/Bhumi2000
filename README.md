@@ -10,7 +10,7 @@ I'm a B.Tech Computer Science and Engineering student at **Bennett University** 
 
 ### [Bakery sales forecasting](https://github.com/Bhumi2000/G186_MP089) · Python, FastAPI, Docker
 
-How many loaves will a bakery sell tomorrow? Our three-person team trained a Random Forest model on sales data from Nagpur. I worked on the prediction API, input validation, tests and container setup.
+How many loaves will a bakery sell tomorrow? Our three-person team trained a Random Forest model on sales data from Nagpur. I tracked datasets with DVC, worked on the prediction API and its tests, and packaged the service in Docker.
 
 After retraining, our model's mean absolute error fell from **122.2 to 49.2 loaves** on the same evaluation set.
 
@@ -18,7 +18,7 @@ After retraining, our model's mean absolute error fell from **122.2 to 49.2 loav
 
 ### [PolicyPilot AI](https://github.com/Bhumi2000/PolicyPilotAI) · FastAPI, React, Gemini
 
-I led a two-person team building a tool that finds relevant policy clauses, drafts a customer support reply and flags cases for human review. The prompt lab lets you compare three approaches on the same complaint.
+I led a two-person team building a tool that finds relevant policy clauses, drafts a customer support reply and flags cases for human review. I worked on the React interface and FastAPI backend, including the API that connects them. The prompt lab lets you compare three approaches on the same complaint.
 
 [See the prompt lab](https://github.com/Bhumi2000/PolicyPilotAI/blob/main/docs/screenshots/shot_promptlab_compare.png) · [Retrieval code](https://github.com/Bhumi2000/PolicyPilotAI/blob/main/backend/app/services/retrieval.py) · [Sample cases](https://github.com/Bhumi2000/PolicyPilotAI/blob/main/test-data/inputs.json)
 
