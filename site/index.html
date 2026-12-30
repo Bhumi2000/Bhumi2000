@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bhumika Sharma — Software &amp; Applied AI</title>
+  <meta name="description" content="Bhumika Sharma’s projects in Python, web development and machine learning, from comparing support replies to forecasting bakery sales.">
+  <meta name="theme-color" content="#0c1018">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>try { if(localStorage.getItem('appearance')==='light') document.documentElement.dataset.theme='light' } catch {}</script>
+  <script type="module" src="main.mjs"></script>
+</head>
+<body id="top">
+  <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></symbol>
+    <symbol id="plus" viewBox="0 0 20 20"><path d="M3 10h14M10 3v14"/></symbol>
+    <symbol id="arrow-up" viewBox="0 0 20 20"><path d="M10 17V3m-6 6 6-6 6 6"/></symbol>
+  </svg>
+  <a class="skip" href="#work">Skip to work</a>
+  <div class="wrap">
+    <header>
+      <a href="#top" class="wordmark" aria-label="Bhumika Sharma, home">
+        <svg viewBox="0 0 38 38" aria-hidden="true"><g transform="translate(19 19)">
+          <ellipse rx="17" ry="7"/><ellipse rx="17" ry="7" transform="rotate(60)"/><ellipse rx="17" ry="7" transform="rotate(120)"/>
+        </g></svg>
+        <span>bhumi2000</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#activity">Activity</a>
+        <button class="icon" id="theme" title="Light mode" aria-label="Switch to light mode" hidden>
+          <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+          <svg class="moon" viewBox="0 0 24 24"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.5 9 9 0 1 0 20.5 14.5Z"/></svg>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="about" aria-label="Introduction">
+        <div>
+          <p class="eyebrow"><span class="dot"></span>Open to internships</p>
+          <h1>Bhumika<br><em>Sharma</em><span>.</span></h1>
+          <p class="intro">I’m a computer science student in India. I build Python APIs and web apps, and I like figuring out where machine learning models go wrong.</p>
+          <p class="intro">I joined my ACM student chapter on the technical team and later co-led public relations.</p>
+          <div class="contacts">
+            <a href="mailto:sharmabhumi2007@gmail.com">Email <svg><use href="#arrow"/></svg></a>
+            <a href="https://github.com/Bhumi2000">GitHub <svg><use href="#arrow"/></svg></a>
+            <a href="https://www.linkedin.com/in/bhumika-sharma-18012007bs/">LinkedIn <svg><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <figure id="sculpture" hidden>
+          <div class="field">
+            <canvas aria-label="Rotating wire sculpture. Drag or use the arrow keys to turn it." role="img" tabindex="0"></canvas>
+          </div>
+          <figcaption>
+            <span id="form-name" aria-live="polite">01 / Trefoil</span>
+            <button class="icon" id="play" aria-label="Pause animation" title="Pause animation">
+              <svg viewBox="0 0 20 20" class="playing"><path d="M7 5v10M13 5v10"/></svg>
+              <svg viewBox="0 0 20 20" class="paused"><path d="M6 4v12l10-6Z"/></svg>
+            </button>
+            <button id="change" title="Change sculpture">Next shape <svg viewBox="0 0 20 20"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></button>
+          </figcaption>
+        </figure>
+      </section>
+      <section id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <h2 id="work-title">Selected <em>work</em></h2>
+          <a class="outside" href="https://github.com/Bhumi2000?tab=repositories">All repositories <svg><use href="#arrow"/></svg></a>
+        </div>
+        <details id="policypilot">
+          <summary><span class="index">01</span><strong>PolicyPilot AI</strong><span class="tag">React · FastAPI · Gemini</span><svg><use href="#plus"/></svg></summary>
+          <div class="story">
+            <p>Support agents can compare three draft replies to the same complaint and check each one against company policy. I led our two-person team and worked on the React interface, the Python backend and the API calls between them.</p>
+            <p>In one test, a warranty question brought up a cancellation clause. Seeing the source next to the draft makes that kind of mistake easier to catch.</p>
+            <div class="links">
+              <a href="https://github.com/Bhumi2000/PolicyPilotAI">Repository</a>
+              <a href="https://github.com/Bhumi2000/PolicyPilotAI/blob/main/docs/screenshots/shot_promptlab_compare.png">Prompt comparison</a>
+              <a href="https://github.com/Bhumi2000/PolicyPilotAI/blob/main/test-data/actual_outputs.json#L44-L50">Test case</a>
+            </div>
+          </div>
+        </details>
+        <details id="forecasting">
+          <summary><span class="index">02</span><strong>Bakery sales forecasting</strong><span class="tag">Python · DVC · Docker</span><svg><use href="#plus"/></svg></summary>
+          <div class="story">
+            <p>Our team forecast daily bread sales for three bakeries in Nagpur. I tracked dataset versions with DVC and packaged the prediction API in Docker.</p>
+            <p>One column recorded the number of loaves in the closing register. That information only exists after the day’s sales, so our pipeline excludes it from training. On the same evaluation set, retraining brought mean absolute error down from 122 to 49 loaves.</p>
+            <div class="links">
+              <a href="https://github.com/Bhumi2000/G186_MP089">Repository</a>
+              <a href="https://github.com/Bhumi2000/G186_MP089/blob/main/src/common.py#L64-L80">Data cleaning</a>
+              <a href="https://github.com/Bhumi2000/G186_MP089/blob/main/reports/findings.yaml#L51-L52">Evaluation</a>
+            </div>
+          </div>
+        </details>
+        <details id="derma">
+          <summary><span class="index">03</span><strong>DermaAI</strong><span class="tag">React · Recharts · Tailwind CSS</span><svg><use href="#plus"/></svg></summary>
+          <div class="story">
+            <p>A skincare journal prototype for previewing images, browsing past entries and exploring progress charts. The public demo uses sample data and a fixed result. It doesn’t analyse photos or provide a diagnosis.</p>
+            <div class="links">
+              <a href="https://github.com/Bhumi2000/project-derma">Repository</a>
+              <a href="https://github.com/Bhumi2000/project-derma/blob/main/src/pages/ProgressGraph.jsx">Chart component</a>
+            </div>
+          </div>
+        </details>
+        <details id="credit-crash">
+          <summary><span class="index">04</span><strong>Credit Crash</strong><span class="tag">React · TypeScript · Express</span><svg><use href="#plus"/></svg></summary>
+          <div class="story">
+            <p>A browser game about buying on credit. Pick one of seven purchases, follow the instalments and compare the final cost with the price tag. Even the zero-interest laptop costs extra because it comes with a processing fee.</p>
+            <div class="links">
+              <a href="https://github.com/Bhumi2000/Credit-Crash">Repository</a>
+              <a href="https://github.com/Bhumi2000/Credit-Crash/blob/main/server/src/data/scenarios.json">Scenarios</a>
+              <a href="https://github.com/Bhumi2000/Credit-Crash/blob/main/server/src/utils/calculations.ts">Calculations</a>
+            </div>
+          </div>
+        </details>
+      </section>
+      <section id="activity" aria-labelledby="activity-title">
+        <div class="section-heading">
+          <h2 id="activity-title">GitHub <em>activity</em></h2>
+          <select id="year" aria-label="Contribution period" hidden><option value="rolling">Past year</option></select>
+        </div>
+        <p id="loading"><a href="https://github.com/Bhumi2000?tab=overview">View my contribution calendar on GitHub ↗</a></p>
+        <div id="history" hidden>
+          <div class="totals" aria-live="polite">
+            <div><span id="sum"></span><small id="period">Contributions</small></div>
+            <div><span id="streak"></span><small>Current streak</small></div>
+            <div><span id="best"></span><small>Longest streak</small></div>
+          </div>
+          <div id="calendar" aria-label="Daily contribution history. Use arrow keys to change date." tabindex="0" role="group"></div>
+          <div class="key"><output for="year" id="readout"></output><span class="legend">Less <i></i><i></i><i></i><i></i><i></i> More</span></div>
+          <p class="updated" id="updated"></p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <h2>Get in <em>touch</em></h2>
+        <p>I’m looking for software development and applied AI internships. I’m open to remote, hybrid and on-site roles.</p>
+        <a class="outside" href="mailto:sharmabhumi2007@gmail.com">sharmabhumi2007@gmail.com <svg><use href="#arrow"/></svg></a>
+      </div>
+      <a href="#top" class="icon" aria-label="Back to top"><svg><use href="#arrow-up"/></svg></a>
+    </footer>
+  </div>
+</body>
+</html>
