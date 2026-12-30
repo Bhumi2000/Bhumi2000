@@ -1,16 +1,19 @@
-I’m **Bhumika**. I build Python APIs and web interfaces for machine learning projects.
+<a href="https://bhumi2000.github.io/Bhumi2000/"><img src="https://bhumi2000.github.io/Bhumi2000/intro.svg" width="100%" alt="Bhumika Sharma — open my personal site" /></a>
 
-### Selected work
+<p align="center">
+  <samp>
+    <a href="https://bhumi2000.github.io/Bhumi2000/">me</a> &nbsp;·&nbsp;
+    <a href="https://bhumi2000.github.io/Bhumi2000/#work">projects</a> &nbsp;·&nbsp;
+    <a href="https://bhumi2000.github.io/Bhumi2000/#activity">activity</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/bhumika-sharma-18012007bs/">linkedin</a> &nbsp;·&nbsp;
+    <a href="mailto:sharmabhumi2007@gmail.com">email</a>
+  </samp>
+</p>
 
-**[PolicyPilot AI](https://github.com/Bhumi2000/PolicyPilotAI)**  
-I led a two-person team building a React and FastAPI app that lets support agents [compare three draft replies](https://github.com/Bhumi2000/PolicyPilotAI/blob/main/docs/screenshots/shot_promptlab_compare.png) to the same complaint.
-
-**[Bakery sales forecasting](https://github.com/Bhumi2000/G186_MP089)**  
-I versioned the datasets with DVC and packaged the prediction API in Docker. After retraining, our model’s [mean absolute error](https://github.com/Bhumi2000/G186_MP089/blob/main/reports/findings.yaml#L51-L52) fell from 122 to 49 loaves.
-
-**[DermaAI](https://github.com/Bhumi2000/project-derma)**  
-A React prototype for a skincare journal with [progress charts](https://github.com/Bhumi2000/project-derma/blob/main/src/pages/ProgressGraph.jsx) built from sample data.
-
----
-
-Open to software development and applied AI internships. &nbsp; [Email](mailto:sharmabhumi2007@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bhumika-sharma-18012007bs/)
+<a href="https://bhumi2000.github.io/Bhumi2000/#activity">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://bhumi2000.github.io/Bhumi2000/stats-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://bhumi2000.github.io/Bhumi2000/stats-dark.svg">
+    <img src="https://bhumi2000.github.io/Bhumi2000/stats-light.svg" width="100%" alt="My current daily streak, longest streak and past year of GitHub contributions. Open the year-by-year calendar.">
+  </picture>
+</a>
